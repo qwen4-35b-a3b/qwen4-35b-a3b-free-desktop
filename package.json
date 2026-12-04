@@ -1,0 +1,9 @@
+{
+  "name": "qwen4-35b-a3b-desktop",
+  "version": "4.0.35",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "plan": "node --experimental-strip-types src/vram_planner.ts"
+  }
+}

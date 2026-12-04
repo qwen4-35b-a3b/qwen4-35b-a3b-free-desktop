@@ -1,0 +1,8 @@
+{
+  "model": "Qwen/Qwen4-35B-A3B",
+  "license": "Apache-2.0",
+  "expertsTotal": 256,
+  "expertsActive": 9,
+  "activeParamsB": 3,
+  "maxContextTokens": 1000000
+}
